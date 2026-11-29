@@ -12,20 +12,20 @@ https://news.google.com/rss/articles/CBMib0FVX3lxTE41bDRFMDVXYUF1ZXlTTE9vY0ROQ3V
 TOP 10 CANDIDATES:
 
 1. 86/100 - Scientists discover signs of a hidden extinction crisis deep beneath the ocean - Science Daily
-2. 86/100 - A space telescope hunting for dark matter just discovered something unexpected - Science Daily
-3. 84/100 - Scientists discover a surprising twist in how the body burns calories - Science Daily
+2. 85/100 - Why Has India Failed to Produce Another Home-Grown Science Nobel Laureate? - Kashmir Life
+3. 84/100 - Scientists may have discovered the hidden root cause of allergies - Science Daily
 4. 84/100 - John Wright’s ‘lucky’ discovery of Jasprit Bumrah: How Mumbai Indians unearthed India’s pace diamond - Moneycontrol.com
-5. 83/100 - Explainer: A million satellites? What SpaceX's Starmind could mean for Earth and space - Reuters
-6. 82/100 - 🐀 Discovery of the remains of a giant rodent - Techno-Science
-7. 81/100 - What happens to Earth’s environment if SpaceX launches 1 million satellites? - The Indian Express
-8. 80/100 - 2026 in photos: AI, robots and new technology - Reuters
-9. 80/100 - PAR Technology (PAR) Stock Looks Fairly Valued on Future Cash Flow - Yahoo Finance
+5. 83/100 - Why is AI suddenly solving decades-old computer science problems? VP ≠ VNP is one of a run - Nacionale
+6. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+7. 80/100 - 2026 in photos: AI, robots and new technology - Reuters
+8. 80/100 - Science, technology and innovation in the age of AI | - UN Trade and Development (UNCTAD)
+9. 80/100 - Ancient human diet discovery upends view on how our ancestors ate - New Atlas
 10. 80/100 - The store AI can’t see: How retailers are fighting for holiday discovery - CNBC
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-11-28T10:42:47.395290+00:00",
+  "created_at": "2026-11-29T10:47:32.243800+00:00",
   "topic": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41bDRFMDVXYUF1ZXlTTE9vY0ROQ3VDR2VYaEk5QUdzWTBBWWpjUl9BZjZwU0JIWEZEY2lEMHhfem0xZnRHdDNicjFZTHlEVnlacXItV25XOVhlVmNRZENIZW5tdDdLb1ZJR3NxbXctZw?oc=5",
   "research_score": 86,
