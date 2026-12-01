@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-Scientists uncover hidden fingerprints of light that could unlock future quantum technologies
+How will AI turn drug discovery from a craft into a process?
 
-SCORE: 86/100
+SCORE: 87/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMib0FVX3lxTE9UY3E3bm1ybXppVWFoTnJmUzBqVFpvVTRKd0FLbjF5b09YVmk0Vk5wZHd1X1JNZXJrd1MzeHBjUVRTZGtZQWZoZzNhVzJQZjJSMnROYWV1LXBXaU9BMFJoSERjSks2cjIwMW1xMk9CYw?oc=5
+https://news.google.com/rss/articles/CBMifkFVX3lxTE1GdGVHTUtnMm90THNyd1BKTEhkeXd3dkJMTG5GUXpjZWNqN1ZFTTlxQlRNekR1NEkyRGJZcVp4eFZFSkdRS092azFxMXAzS1ZydERFcURzRUUxRWZsYkpvaGJjVG5YMXpsTG9tVG1fQWpQN0JaUGVDbzVJdHNzZw?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 86/100 - Scientists uncover hidden fingerprints of light that could unlock future quantum technologies - Science Daily
-2. 85/100 - Why is Tactile Systems Technology stock gaining today? By Investing.com - Investing.com India
-3. 84/100 - Scientists may have discovered the hidden root cause of allergies - Science Daily
-4. 84/100 - NASA Science Mission Directorate Evaluates Space Crop Candidates for Deep-Space Exploration Habitats - CASRAI
-5. 84/100 - NASA’s CRS-25 mission delivers new technology for robotic construction in space - Defensehere
-6. 80/100 - New history trail brings Lincoln’s green spaces to life - City of Lincoln Council
-7. 79/100 - How feasible are AI data centers in space? Unpacking SpaceX's plan to launch a million satellites - DW.com
-8. 78/100 - Technology One Limited (ASX:TNE): How AI Adoption Is Changing Its Enterprise Software Revenue Mix - Kalkine
-9. 78/100 - Small Spaces, Smarter Cooling: How Compact AC Technology Is Changing Urban Living - TheTechPanda
-10. 78/100 - MIT scientists discover a hidden switch that helps colon cancer spread - Science Daily
+1. 87/100 - How will AI turn drug discovery from a craft into a process? - pharmaphorum
+2. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
+3. 82/100 - New discovery reveals what may be holding back room-temperature superconductors - Science Daily
+4. 82/100 - AI ‘encryption-breaking’ discovery is not a threat, cryptographers say - The Record from Recorded Future News
+5. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+6. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
+7. 81/100 - How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy - KFF
+8. 81/100 - How Much Electricity Does a Heated Blanket Use Compared With a Space Heater? - The Gadgeteer
+9. 81/100 - Mystery solved? Smoke billowing from St. George storm drains was human-caused. - The Salt Lake Tribune
+10. 80/100 - FAA administrator testifies on national airspace system technology: Here's what you need to know - CNBC
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-11-30T12:01:16.869943+00:00",
-  "topic": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
-  "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UY3E3bm1ybXppVWFoTnJmUzBqVFpvVTRKd0FLbjF5b09YVmk0Vk5wZHd1X1JNZXJrd1MzeHBjUVRTZGtZQWZoZzNhVzJQZjJSMnROYWV1LXBXaU9BMFJoSERjSks2cjIwMW1xMk9CYw?oc=5",
-  "research_score": 86,
+  "created_at": "2026-12-01T19:41:53.813564+00:00",
+  "topic": "How will AI turn drug discovery from a craft into a process?",
+  "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GdGVHTUtnMm90THNyd1BKTEhkeXd3dkJMTG5GUXpjZWNqN1ZFTTlxQlRNekR1NEkyRGJZcVp4eFZFSkdRS092azFxMXAzS1ZydERFcURzRUUxRWZsYkpvaGJjVG5YMXpsTG9tVG1fQWpQN0JaUGVDbzVJdHNzZw?oc=5",
+  "research_score": 87,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
