@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’
+How China's Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall
 
-SCORE: 82/100
+SCORE: 84/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEpadWh2Q0tqR3pTWk82QTF6cXlSUEVtc3oyLThkQUZDYzBISEs0TUl0U0ZqN2Z6M2xXR1pjcTh2ZUZOZUVZNVpNa2xVaXdiZVh0VFg5R24tOS1VUEVMLVp6am1SamxBWEpwWk5sQ1owcE1fd2lfWEVfOVd3aVdrX1dIdnJlUXVuZGVTOEtFclFpMHVteVBKUjVUTnk3cnQ5dHc?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxNUlh0ZDRTbXl5NG5sWkY3SHFtb19LVnZ3TUkyOFRkaTJkZ0JWSDAzYnItcEYwOV83OURTQ0NZZ3VOUXlWRlM0YndfYjc5Rzl5SGplU3pUN1dsZlVBdU1IX1QwQ0NCUzh6UGFZRzQxWERIYkFDdDJLYlN1S0owSDRJam05V2ZEakt2VmU3RG55eFBFSHJkWE92V05Sb0FidFNwOVZSUVlkeHNDU19VWGFjY19oOA?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
-2. 82/100 - Discovery Loop Raises $1.2B Seed to Automate Science and Engineering - Unite.AI
-3. 81/100 - AI Is Accelerating Vulnerability Discovery. Can Logistics Keep Up? - Logistics Viewpoints
-4. 80/100 - NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth - SciTechDaily
-5. 80/100 - How Expert Witness AI Use Ends Up In Discovery - Legal 500
-6. 79/100 - From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News
-7. 78/100 - CES 2027: FORVIA showcases how AI is transforming automotive technology - Yahoo Finance Australia
-8. 78/100 - House Examines How AI Is Advancing Science and Medical Research - Legis1
-9. 78/100 - Scientists discover how Viagra may help stop cancer from spreading - Science Daily
-10. 78/100 - OpenAI’s latest model cracked a historical mystery. That’s a warning for the future. - TechCrunch
+1. 84/100 - How China's Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall - TWZ
+2. 82/100 - Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences - Pharmaceutical Executive
+3. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
+4. 82/100 - Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News
+5. 82/100 - Jeff Dean’s Discovery Loop Raises $1.2B Seed to Automate AI and Science Research - Wowtale
+6. 82/100 - The Engineering Loop Behind AI Drug Discovery — Sri Kosuri, Octant｜Latent Space - finance.biggo.com
+7. 81/100 - AI Is Accelerating Vulnerability Discovery. Can Logistics Keep Up? - ARC Advisory
+8. 81/100 - AI Is Accelerating Vulnerability Discovery. Can Logistics Keep Up? - Logistics Viewpoints
+9. 80/100 - Space firms boost sustainability in oceans and orbit - UK Research and Innovation (UKRI)
+10. 80/100 - Bitcoin vs AI: Why A New Anthropic Discovery Has Crypto On Edge - NDTV
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-03T00:50:01.966313+00:00",
-  "topic": "Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’",
-  "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEpadWh2Q0tqR3pTWk82QTF6cXlSUEVtc3oyLThkQUZDYzBISEs0TUl0U0ZqN2Z6M2xXR1pjcTh2ZUZOZUVZNVpNa2xVaXdiZVh0VFg5R24tOS1VUEVMLVp6am1SamxBWEpwWk5sQ1owcE1fd2lfWEVfOVd3aVdrX1dIdnJlUXVuZGVTOEtFclFpMHVteVBKUjVUTnk3cnQ5dHc?oc=5",
-  "research_score": 82,
+  "created_at": "2026-12-04T03:25:37.104424+00:00",
+  "topic": "How China's Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall",
+  "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUlh0ZDRTbXl5NG5sWkY3SHFtb19LVnZ3TUkyOFRkaTJkZ0JWSDAzYnItcEYwOV83OURTQ0NZZ3VOUXlWRlM0YndfYjc5Rzl5SGplU3pUN1dsZlVBdU1IX1QwQ0NCUzh6UGFZRzQxWERIYkFDdDJLYlN1S0owSDRJam05V2ZEakt2VmU3RG55eFBFSHJkWE92V05Sb0FidFNwOVZSUVlkeHNDU19VWGFjY19oOA?oc=5",
+  "research_score": 84,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
