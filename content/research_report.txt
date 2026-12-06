@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-What is the Nancy Gracy Roman Space Telescope?
+How to Organize Research Conferences for AI-Done Science?
 
-SCORE: 87/100
+SCORE: 85/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMidkFVX3lxTE9HcVRBM2hxNS15YWhUaGhCUk8zZ20yZ3F1blR6T2xWbEswTXZBOVl0NktZLTdveXlSUlJUYXVkeF9Wc2RCSnpvYkYtTzlkUjR2VnpubGtQYmw1REtXU2pjdDVVU01TSkhzd1M2R2dxV0pGeXRvbGc?oc=5
+https://news.google.com/rss/articles/CBMic0FVX3lxTE4wTzZUdnBsTFY3a0JLaDc0QTl5Q3BMSGZhV0JqMVktWXRVTW5tLUg4dU5qWVI3WWx2MG5iZTlqcTRSaVV6TUh6bGxXQWlzOTRwV0xmYTF4djFOYWsxeGxXbXhtTUVfYndqOU92YUthOTRydG8?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 87/100 - What is the Nancy Gracy Roman Space Telescope? - Saint Louis Science Center
-2. 83/100 - AI's 'King Midas' problem: What happens when artificial intelligence will do anything to pursue its goal? - Live Science
-3. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
-4. 82/100 - Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences - Pharmaceutical Executive
-5. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
-6. 82/100 - Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News
-7. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-8. 81/100 - AI Is Accelerating Vulnerability Discovery. Can Logistics Keep Up? - ARC Advisory
-9. 80/100 - Bitcoin vs AI: Why A New Anthropic Discovery Has Crypto On Edge - NDTV
-10. 80/100 - The Art of Discovery: How Creative Practices Can Expand Architectural Imagination - ArchDaily
+1. 85/100 - How to Organize Research Conferences for AI-Done Science? - alphaXiv
+2. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
+3. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
+4. 82/100 - Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences - PharmExec.com
+5. 82/100 - Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News
+6. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+7. 81/100 - Math and Computer Science Have Been Upended. Is Medicine Vulnerable? - Ground Truths | Eric Topol
+8. 80/100 - The Art of Discovery: How Creative Practices Can Expand Architectural Imagination - ArchDaily
+9. 80/100 - Quantum Discovery Could Transform How We Manipulate Light - SciTechDaily
+10. 80/100 - Bitcoin vs AI: Why A New Anthropic Discovery Has Crypto On Edge - NDTV
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-05T10:59:46.778720+00:00",
-  "topic": "What is the Nancy Gracy Roman Space Telescope?",
-  "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HcVRBM2hxNS15YWhUaGhCUk8zZ20yZ3F1blR6T2xWbEswTXZBOVl0NktZLTdveXlSUlJUYXVkeF9Wc2RCSnpvYkYtTzlkUjR2VnpubGtQYmw1REtXU2pjdDVVU01TSkhzd1M2R2dxV0pGeXRvbGc?oc=5",
-  "research_score": 87,
+  "created_at": "2026-12-06T10:40:55.921042+00:00",
+  "topic": "How to Organize Research Conferences for AI-Done Science?",
+  "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wTzZUdnBsTFY3a0JLaDc0QTl5Q3BMSGZhV0JqMVktWXRVTW5tLUg4dU5qWVI3WWx2MG5iZTlqcTRSaVV6TUh6bGxXQWlzOTRwV0xmYTF4djFOYWsxeGxXbXhtTUVfYndqOU92YUthOTRydG8?oc=5",
+  "research_score": 85,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
