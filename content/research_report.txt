@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-How to Organize Research Conferences for AI-Done Science?
+Tiny flaws in a strange metal unlock a century-old quantum mystery
 
-SCORE: 85/100
+SCORE: 84/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMic0FVX3lxTE4wTzZUdnBsTFY3a0JLaDc0QTl5Q3BMSGZhV0JqMVktWXRVTW5tLUg4dU5qWVI3WWx2MG5iZTlqcTRSaVV6TUh6bGxXQWlzOTRwV0xmYTF4djFOYWsxeGxXbXhtTUVfYndqOU92YUthOTRydG8?oc=5
+https://news.google.com/rss/articles/CBMib0FVX3lxTE1pSEs3U2NkVjZfakNCTFVsNVR6dC1VenRVTFVCMnZtSjRKeU9zdUJlR2l2QTQ5Y3dyNW1VVk5JQk4ybWNseGpjc1ZDZmJabmJNZmMxaU9haEFZOWgzV1picjRNMHNiMC1nMVgwT0ZSUQ?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 85/100 - How to Organize Research Conferences for AI-Done Science? - alphaXiv
-2. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
+1. 84/100 - Tiny flaws in a strange metal unlock a century-old quantum mystery - Science Daily
+2. 82/100 - Video | Siddhartha Mukherjee on AI, Cancer Research And The Future Of Scientific Discovery - NDTV
 3. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
-4. 82/100 - Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences - PharmExec.com
-5. 82/100 - Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News
-6. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-7. 81/100 - Math and Computer Science Have Been Upended. Is Medicine Vulnerable? - Ground Truths | Eric Topol
-8. 80/100 - The Art of Discovery: How Creative Practices Can Expand Architectural Imagination - ArchDaily
-9. 80/100 - Quantum Discovery Could Transform How We Manipulate Light - SciTechDaily
-10. 80/100 - Bitcoin vs AI: Why A New Anthropic Discovery Has Crypto On Edge - NDTV
+4. 82/100 - Amazon To Spend Up To $100 Million On AI And Robotics Discovery Labs - Dataconomy
+5. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+6. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
+7. 81/100 - Liu Cixin on AI: Why Does Human-Created Artificial Intelligence Increasingly Resemble "Alien Civilization"? - 36Kr
+8. 81/100 - Math and Computer Science Have Been Upended. Is Medicine Vulnerable? - Ground Truths | Eric Topol
+9. 81/100 - Did ancient humans arrive in India 50,000 years ago? BHU makes stunning discovery - India Today
+10. 80/100 - Quantum Discovery Could Transform How We Manipulate Light - SciTechDaily
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-06T10:40:55.921042+00:00",
-  "topic": "How to Organize Research Conferences for AI-Done Science?",
-  "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wTzZUdnBsTFY3a0JLaDc0QTl5Q3BMSGZhV0JqMVktWXRVTW5tLUg4dU5qWVI3WWx2MG5iZTlqcTRSaVV6TUh6bGxXQWlzOTRwV0xmYTF4djFOYWsxeGxXbXhtTUVfYndqOU92YUthOTRydG8?oc=5",
-  "research_score": 85,
+  "created_at": "2026-12-07T11:53:19.782590+00:00",
+  "topic": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+  "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pSEs3U2NkVjZfakNCTFVsNVR6dC1VenRVTFVCMnZtSjRKeU9zdUJlR2l2QTQ5Y3dyNW1VVk5JQk4ybWNseGpjc1ZDZmJabmJNZmMxaU9haEFZOWgzV1picjRNMHNiMC1nMVgwT0ZSUQ?oc=5",
+  "research_score": 84,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
