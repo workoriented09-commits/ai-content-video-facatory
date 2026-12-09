@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-AI reverse engineering: independent discovery or trade secret misappropriation under Thai law?
+BMS partners with Medra on AI and robotics for therapeutic discovery
 
-SCORE: 87/100
+SCORE: 90/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLWdaMjhkdGY0YlhTekZIakR6Z202ZkxGWUY0S0dHWGRwQlc1TjBLOVROQm8yUk5QbEJqbUlwQkIxTTNNR3hCQm0zTUlMdXVVYi1zTFFXazNYcUVYWnljNDJocFBWaTFXUG1NNDZaQTBjRlU4aFFTTGFfTllXMVkzRmdkenVaczdjbjVYNmN1bkxVZjRVaTZjay05cU5SUGhxbzNVMXUyM1k4M0NoSWNDTjlMTHNNTVV4QmFEcGdzREs1ZmtXY29UUmZCX1BTcm5NSU5DbzlqQ3ZZUU8yX2dsNkdDRFBfOXF6MDlydlBrUzZXQnpQaWY3Q1pWOA?oc=5
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2pIWlpsM1RMakxrMHYyYW14YS04dzQ1Tl9zNHpCb0EzVGd6Q1daMUduZC11WWRLTS16SklSYklwcnVwdnBfMHV1OXppWVpOQkFWTzRldlNqb2JSRjROems4ZnZ0X0dkM2twMkVOWTZObzdEdDBZeFpuUmdrUXMtal94ODIybGJN?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 87/100 - AI reverse engineering: independent discovery or trade secret misappropriation under Thai law? - Managing Intellectual Property
-2. 84/100 - Tiny flaws in a strange metal unlock a century-old quantum mystery - Science Daily
-3. 83/100 - Ancient Egypt’s most shocking palace conspiracy: What is the mystery of the “Screaming Mummy”? - TodayPress.tv
-4. 82/100 - Artificial Intelligence in Business Management: Why Future Managers Need AI Skills - Shiksha.com
-5. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
-6. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-7. 81/100 - Is Your Technology Solving a Real Drug Discovery Problem? - The Medicine Maker
-8. 80/100 - Failed SpaceX Merger Leaves Tesla to Defend Costly Technology Bets - Hungarian Conservative
-9. 80/100 - The Art of Discovery: How Creative Practices Can Expand Architectural Imagination - ArchDaily
-10. 79/100 - Do grants constrain scientists’ freedom of research? - Science|Business
+1. 90/100 - BMS partners with Medra on AI and robotics for therapeutic discovery - Pharmaceutical Technology
+2. 82/100 - James Webb reveals the surprisingly rocky past of giant gas planets - Science Daily
+3. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
+4. 82/100 - Bristol Myers Squibb (BMY) Is Bringing AI Robotics Into Drug Discovery - Yahoo Finance
+5. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+6. 81/100 - Why Is Macquarie Technology Group (ASX:MAQ) Investing in Data Centre Capacity? - Kalkine
+7. 80/100 - Hippos Crossed 250 Miles of Open Ocean to Reach Madagascar, And Scientists Still Can't Explain How - ScienceAlert
+8. 80/100 - Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya History - ZME Science
+9. 80/100 - ‘Please find Planet 9’: A PhD student just used Claude AI to find a hidden dwarf planet in 12-year-old space data — and it made the astronomical discovery in under five hours - TechRadar
+10. 79/100 - Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Nasdaq
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-08T13:32:03.074139+00:00",
-  "topic": "AI reverse engineering: independent discovery or trade secret misappropriation under Thai law?",
-  "source": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLWdaMjhkdGY0YlhTekZIakR6Z202ZkxGWUY0S0dHWGRwQlc1TjBLOVROQm8yUk5QbEJqbUlwQkIxTTNNR3hCQm0zTUlMdXVVYi1zTFFXazNYcUVYWnljNDJocFBWaTFXUG1NNDZaQTBjRlU4aFFTTGFfTllXMVkzRmdkenVaczdjbjVYNmN1bkxVZjRVaTZjay05cU5SUGhxbzNVMXUyM1k4M0NoSWNDTjlMTHNNTVV4QmFEcGdzREs1ZmtXY29UUmZCX1BTcm5NSU5DbzlqQ3ZZUU8yX2dsNkdDRFBfOXF6MDlydlBrUzZXQnpQaWY3Q1pWOA?oc=5",
-  "research_score": 87,
+  "created_at": "2026-12-09T15:13:47.636927+00:00",
+  "topic": "BMS partners with Medra on AI and robotics for therapeutic discovery",
+  "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2pIWlpsM1RMakxrMHYyYW14YS04dzQ1Tl9zNHpCb0EzVGd6Q1daMUduZC11WWRLTS16SklSYklwcnVwdnBfMHV1OXppWVpOQkFWTzRldlNqb2JSRjROems4ZnZ0X0dkM2twMkVOWTZObzdEdDBZeFpuUmdrUXMtal94ODIybGJN?oc=5",
+  "research_score": 90,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
