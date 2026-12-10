@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-BMS partners with Medra on AI and robotics for therapeutic discovery
+Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?
 
-SCORE: 90/100
+SCORE: 87/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2pIWlpsM1RMakxrMHYyYW14YS04dzQ1Tl9zNHpCb0EzVGd6Q1daMUduZC11WWRLTS16SklSYklwcnVwdnBfMHV1OXppWVpOQkFWTzRldlNqb2JSRjROems4ZnZ0X0dkM2twMkVOWTZObzdEdDBZeFpuUmdrUXMtal94ODIybGJN?oc=5
+https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWltS3hkclRFeFFybVBWVEVIUk9ibnZpSW0ybVpFcXF5SVZ4MEZLSlRJeEtVQmVWYjR6VTBPaXEwTlZyZGZGWHY3X1ZsUXNyQ0FfemxueFQ1N2twdmpFYkRWOUdOQ0pvUjFFMTE5dU9sLUZKMFdiRENMSDhJV3B5RUFxN0tYUjd0dmg3aFlQd29uNVFpS3FPOVNzTDZpaU03Ql9nQzFsRV9pS0czX0lJMW0zOGpra2xXRVNaNXB2cXlYdGotcEw2eUdkaDFIY0xfN0NzUkhOcjR0TUNxU01JV2JXTTh3UQ?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 90/100 - BMS partners with Medra on AI and robotics for therapeutic discovery - Pharmaceutical Technology
-2. 82/100 - James Webb reveals the surprisingly rocky past of giant gas planets - Science Daily
-3. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
-4. 82/100 - Bristol Myers Squibb (BMY) Is Bringing AI Robotics Into Drug Discovery - Yahoo Finance
-5. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-6. 81/100 - Why Is Macquarie Technology Group (ASX:MAQ) Investing in Data Centre Capacity? - Kalkine
-7. 80/100 - Hippos Crossed 250 Miles of Open Ocean to Reach Madagascar, And Scientists Still Can't Explain How - ScienceAlert
-8. 80/100 - Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya History - ZME Science
-9. 80/100 - ‘Please find Planet 9’: A PhD student just used Claude AI to find a hidden dwarf planet in 12-year-old space data — and it made the astronomical discovery in under five hours - TechRadar
-10. 79/100 - Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Nasdaq
+1. 87/100 - Can QCOM's Automotive Technology Shape the Future of Smart Vehicles? - The Globe and Mail
+2. 81/100 - The AI Arbitrator: How Will Artificial Intelligence Shape Arbitration In 2027 And Beyond? - Legal 500
+3. 79/100 - Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Nasdaq
+4. 79/100 - Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Yahoo Finance
+5. 78/100 - AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com
+6. 78/100 - Vegans Show Lower Diversity but Healthier Gut Traits - Technology Networks
+7. 78/100 - SPARK showcases AI innovations and technology ecosystem at GITEX - Sharjah24
+8. 78/100 - How Telecom and Life Sciences Can Expand India's Space Economy - orfonline.org
+9. 78/100 - Astronomers may have finally solved a 50-year-old mystery of the Sun - Science Daily
+10. 78/100 - The Sun contains 55% more silver than we thought, solving a cosmic mystery - Science Daily
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-09T15:13:47.636927+00:00",
-  "topic": "BMS partners with Medra on AI and robotics for therapeutic discovery",
-  "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2pIWlpsM1RMakxrMHYyYW14YS04dzQ1Tl9zNHpCb0EzVGd6Q1daMUduZC11WWRLTS16SklSYklwcnVwdnBfMHV1OXppWVpOQkFWTzRldlNqb2JSRjROems4ZnZ0X0dkM2twMkVOWTZObzdEdDBZeFpuUmdrUXMtal94ODIybGJN?oc=5",
-  "research_score": 90,
+  "created_at": "2026-12-10T17:05:10.178822+00:00",
+  "topic": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
+  "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWltS3hkclRFeFFybVBWVEVIUk9ibnZpSW0ybVpFcXF5SVZ4MEZLSlRJeEtVQmVWYjR6VTBPaXEwTlZyZGZGWHY3X1ZsUXNyQ0FfemxueFQ1N2twdmpFYkRWOUdOQ0pvUjFFMTE5dU9sLUZKMFdiRENMSDhJV3B5RUFxN0tYUjd0dmg3aFlQd29uNVFpS3FPOVNzTDZpaU03Ql9nQzFsRV9pS0czX0lJMW0zOGpra2xXRVNaNXB2cXlYdGotcEw2eUdkaDFIY0xfN0NzUkhOcjR0TUNxU01JV2JXTTh3UQ?oc=5",
+  "research_score": 87,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
