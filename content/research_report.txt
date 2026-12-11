@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?
+Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench
 
-SCORE: 87/100
+SCORE: 90/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWltS3hkclRFeFFybVBWVEVIUk9ibnZpSW0ybVpFcXF5SVZ4MEZLSlRJeEtVQmVWYjR6VTBPaXEwTlZyZGZGWHY3X1ZsUXNyQ0FfemxueFQ1N2twdmpFYkRWOUdOQ0pvUjFFMTE5dU9sLUZKMFdiRENMSDhJV3B5RUFxN0tYUjd0dmg3aFlQd29uNVFpS3FPOVNzTDZpaU03Ql9nQzFsRV9pS0czX0lJMW0zOGpra2xXRVNaNXB2cXlYdGotcEw2eUdkaDFIY0xfN0NzUkhOcjR0TUNxU01JV2JXTTh3UQ?oc=5
+https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 87/100 - Can QCOM's Automotive Technology Shape the Future of Smart Vehicles? - The Globe and Mail
-2. 81/100 - The AI Arbitrator: How Will Artificial Intelligence Shape Arbitration In 2027 And Beyond? - Legal 500
-3. 79/100 - Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Nasdaq
-4. 79/100 - Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Yahoo Finance
-5. 78/100 - AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com
-6. 78/100 - Vegans Show Lower Diversity but Healthier Gut Traits - Technology Networks
-7. 78/100 - SPARK showcases AI innovations and technology ecosystem at GITEX - Sharjah24
-8. 78/100 - How Telecom and Life Sciences Can Expand India's Space Economy - orfonline.org
-9. 78/100 - Astronomers may have finally solved a 50-year-old mystery of the Sun - Science Daily
-10. 78/100 - The Sun contains 55% more silver than we thought, solving a cosmic mystery - Science Daily
+1. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
+2. 88/100 - Why the Future of Drug Discovery Depends on More Than Technology - Physicians Weekly
+3. 87/100 - How could AI impact drug discovery and development? - UK Parliament
+4. 85/100 - Future Of Investing: How Technology Helped Small-Town Investors In India? - NDTV
+5. 84/100 - After eight years in space, two spacecraft make history at Mercury - Science Daily
+6. 84/100 - How Anthropic’s AI Discovery Ignited a Race to Protect the Internet - The New York Times
+7. 82/100 - How to Create Interactive Mystery Trailers with Hidden Clues - Star of Mysore
+8. 82/100 - AI Drug Discovery Faces Its Reality Check - Genetic Engineering and Biotechnology News
+9. 82/100 - US Air Force restricts Platform One access amid Chinese code discovery - Airforce Technology
+10. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-10T17:05:10.178822+00:00",
-  "topic": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
-  "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWltS3hkclRFeFFybVBWVEVIUk9ibnZpSW0ybVpFcXF5SVZ4MEZLSlRJeEtVQmVWYjR6VTBPaXEwTlZyZGZGWHY3X1ZsUXNyQ0FfemxueFQ1N2twdmpFYkRWOUdOQ0pvUjFFMTE5dU9sLUZKMFdiRENMSDhJV3B5RUFxN0tYUjd0dmg3aFlQd29uNVFpS3FPOVNzTDZpaU03Ql9nQzFsRV9pS0czX0lJMW0zOGpra2xXRVNaNXB2cXlYdGotcEw2eUdkaDFIY0xfN0NzUkhOcjR0TUNxU01JV2JXTTh3UQ?oc=5",
-  "research_score": 87,
+  "created_at": "2026-12-11T18:30:06.157325+00:00",
+  "topic": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+  "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5",
+  "research_score": 90,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
