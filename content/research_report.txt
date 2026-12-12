@@ -13,19 +13,19 @@ TOP 10 CANDIDATES:
 
 1. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
 2. 88/100 - Why the Future of Drug Discovery Depends on More Than Technology - Physicians Weekly
-3. 87/100 - How could AI impact drug discovery and development? - UK Parliament
-4. 85/100 - Future Of Investing: How Technology Helped Small-Town Investors In India? - NDTV
-5. 84/100 - After eight years in space, two spacecraft make history at Mercury - Science Daily
-6. 84/100 - How Anthropic’s AI Discovery Ignited a Race to Protect the Internet - The New York Times
-7. 82/100 - How to Create Interactive Mystery Trailers with Hidden Clues - Star of Mysore
-8. 82/100 - AI Drug Discovery Faces Its Reality Check - Genetic Engineering and Biotechnology News
-9. 82/100 - US Air Force restricts Platform One access amid Chinese code discovery - Airforce Technology
-10. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+3. 86/100 - Dubai adds GITEX robotics and space shows, with Bengaluru edition set for June - PRESS Insider
+4. 84/100 - Why Trust—Not Technology—Decides How Far AI Scales in Construction - CXOToday.com
+5. 84/100 - Shower epiphanies are real. Neuroscience explains why they happen - Scientific American
+6. 84/100 - After eight years in space, two spacecraft make history at Mercury - Science Daily
+7. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
+8. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
+9. 82/100 - How to Create Interactive Mystery Trailers with Hidden Clues - Star of Mysore
+10. 82/100 - AI Drug Discovery Faces Its Reality Check - Genetic Engineering and Biotechnology News
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-11T18:30:06.157325+00:00",
+  "created_at": "2026-12-12T17:08:03.062698+00:00",
   "topic": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5",
   "research_score": 90,
