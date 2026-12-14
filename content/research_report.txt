@@ -12,20 +12,20 @@ https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZ
 TOP 10 CANDIDATES:
 
 1. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
-2. 88/100 - Why the Future of Drug Discovery Depends on More Than Technology - Physicians Weekly
-3. 87/100 - ISRO Announces Free Online Training For Students Who Want To Learn Space Science? - NDTV Profit
+2. 85/100 - Opinion: Why Is Your Airline Seat Guaranteed, but Your Overhead Bin Space Isn’t? - Business Traveller
+3. 84/100 - Scientists uncover a surprising reason why some children struggle with math - Science Daily
 4. 84/100 - NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars - Science Daily
-5. 84/100 - After eight years in space, two spacecraft make history at Mercury - Science Daily
-6. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
-7. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
-8. 82/100 - AI Drug Discovery Faces Its Reality Check - Genetic Engineering and Biotechnology News
-9. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-10. 82/100 - US Air Force restricts Platform One access amid Chinese code discovery - Airforce Technology
+5. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
+6. 82/100 - NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds - SciTechDaily
+7. 82/100 - IPM Discovery Center 2027: "Shaping the future of green retail" - FloralDaily
+8. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+9. 81/100 - AI is transforming mathematics, but will human discovery lose its place? - BusinessLine
+10. 80/100 - NASA’s Voyager 1 Sending Data to Earth Again - NASA Science (.gov)
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-13T16:23:42.584181+00:00",
+  "created_at": "2026-12-14T17:49:16.307535+00:00",
   "topic": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5",
   "research_score": 90,
