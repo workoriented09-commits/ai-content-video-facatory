@@ -12,20 +12,20 @@ https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZ
 TOP 10 CANDIDATES:
 
 1. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
-2. 85/100 - Opinion: Why Is Your Airline Seat Guaranteed, but Your Overhead Bin Space Isn’t? - Business Traveller
-3. 84/100 - Scientists uncover a surprising reason why some children struggle with math - Science Daily
+2. 88/100 - How AI-Powered Search Is Changing the Technology Behind Online Discovery - Technology Org
+3. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
 4. 84/100 - NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars - Science Daily
-5. 82/100 - Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’ - TechCrunch
-6. 82/100 - NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds - SciTechDaily
-7. 82/100 - IPM Discovery Center 2027: "Shaping the future of green retail" - FloralDaily
-8. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-9. 81/100 - AI is transforming mathematics, but will human discovery lose its place? - BusinessLine
+5. 82/100 - Rocks’n’Futures launches mining technology discovery platform - Mining Technology
+6. 82/100 - Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal - Pharmaceutical Technology
+7. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+8. 80/100 - Scientists give robots glowing skin that lights up with every move - Science Daily
+9. 80/100 - Earth’s oldest crystals are rewriting our planet’s origin story - Science Daily
 10. 80/100 - NASA’s Voyager 1 Sending Data to Earth Again - NASA Science (.gov)
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-14T17:49:16.307535+00:00",
+  "created_at": "2026-12-15T21:57:41.433076+00:00",
   "topic": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5",
   "research_score": 90,
