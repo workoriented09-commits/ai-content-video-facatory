@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench
+146,000-year-old discovery reveals the hidden genius of ancient humans
 
-SCORE: 90/100
+SCORE: 96/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5
+https://news.google.com/rss/articles/CBMib0FVX3lxTFBhN21zUmUtZF9XNkJ4RW1SeEdzb282S3FhUWJOel9qeDZSUTVtZ2ZKRjBzZUJHeVZlT3JRUVVHSHY4bV9jUHpCTU9sTlgyYXVsOVVlYWJ2ZG9qSnJiYVkydnhGU01UYVFSbVp0dG5rSQ?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
-2. 88/100 - How AI-Powered Search Is Changing the Technology Behind Online Discovery - Technology Org
-3. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
-4. 84/100 - NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars - Science Daily
-5. 82/100 - Rocks’n’Futures launches mining technology discovery platform - Mining Technology
-6. 82/100 - Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal - Pharmaceutical Technology
-7. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-8. 80/100 - Scientists give robots glowing skin that lights up with every move - Science Daily
-9. 80/100 - Earth’s oldest crystals are rewriting our planet’s origin story - Science Daily
-10. 80/100 - NASA’s Voyager 1 Sending Data to Earth Again - NASA Science (.gov)
+1. 96/100 - 146,000-year-old discovery reveals the hidden genius of ancient humans - Science Daily
+2. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
+3. 84/100 - NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough - Science Daily
+4. 82/100 - Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal - Pharmaceutical Technology
+5. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+6. 82/100 - Rocks’n’Futures launches mining technology discovery platform - Mining Technology
+7. 81/100 - AI: Artificial Intelligence (4K UHD Steelbook Review) - Why So Blu?
+8. 80/100 - UK’s first robotic stone carving factory aims to revive dwindling craft | Technology - The Guardian
+9. 80/100 - AI taught robots to think. Now they need to learn to move. - MIT Technology Review
+10. 80/100 - Scientists give robots glowing skin that lights up with every move - Science Daily
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-15T21:57:41.433076+00:00",
-  "topic": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-  "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5",
-  "research_score": 90,
+  "created_at": "2026-12-16T13:38:40.377254+00:00",
+  "topic": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+  "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhN21zUmUtZF9XNkJ4RW1SeEdzb282S3FhUWJOel9qeDZSUTVtZ2ZKRjBzZUJHeVZlT3JRUVVHSHY4bV9jUHpCTU9sTlgyYXVsOVVlYWJ2ZG9qSnJiYVkydnhGU01UYVFSbVp0dG5rSQ?oc=5",
+  "research_score": 96,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
