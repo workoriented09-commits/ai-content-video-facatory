@@ -13,19 +13,19 @@ TOP 10 CANDIDATES:
 
 1. 96/100 - 146,000-year-old discovery reveals the hidden genius of ancient humans - Science Daily
 2. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
-3. 84/100 - NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough - Science Daily
-4. 82/100 - Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal - Pharmaceutical Technology
-5. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-6. 82/100 - Rocks’n’Futures launches mining technology discovery platform - Mining Technology
-7. 81/100 - AI: Artificial Intelligence (4K UHD Steelbook Review) - Why So Blu?
-8. 80/100 - UK’s first robotic stone carving factory aims to revive dwindling craft | Technology - The Guardian
-9. 80/100 - AI taught robots to think. Now they need to learn to move. - MIT Technology Review
-10. 80/100 - Scientists give robots glowing skin that lights up with every move - Science Daily
+3. 89/100 - The hidden AI tax: Are smartphone buyers paying for technology they don’t actually use? - Fortune India
+4. 87/100 - How Is Algorae Pharmaceuticals (ASX:1AI) Building Its Generic Medicines and AI Drug Discovery Businesses? - Kalkine
+5. 86/100 - Why Milankovitch (Orbital) Cycles Can’t Explain Earth’s Current Warming - NASA Science (.gov)
+6. 84/100 - NASA’s Roman Space Telescope just captured 300 million stars in a single image - Science Daily
+7. 82/100 - Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal - Pharmaceutical Technology
+8. 82/100 - JW Pharmaceutical Taps Space Microgravity Protein Structure Data for AI Drug Discovery - BigGo Finance
+9. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+10. 80/100 - UK’s first robotic stone carving factory aims to revive dwindling craft | Technology - The Guardian
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-16T13:38:40.377254+00:00",
+  "created_at": "2026-12-17T08:41:58.573710+00:00",
   "topic": "146,000-year-old discovery reveals the hidden genius of ancient humans",
   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhN21zUmUtZF9XNkJ4RW1SeEdzb282S3FhUWJOel9qeDZSUTVtZ2ZKRjBzZUJHeVZlT3JRUVVHSHY4bV9jUHpCTU9sTlgyYXVsOVVlYWJ2ZG9qSnJiYVkydnhGU01UYVFSbVp0dG5rSQ?oc=5",
   "research_score": 96,
