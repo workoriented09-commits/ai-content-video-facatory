@@ -13,19 +13,19 @@ TOP 10 CANDIDATES:
 
 1. 96/100 - 146,000-year-old discovery reveals the hidden genius of ancient humans - Science Daily
 2. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
-3. 88/100 - Discovery of an ancient star with a never-before-seen chemical composition - Universe Space Tech
-4. 87/100 - How could AI impact drug discovery and development? - UK Parliament
+3. 87/100 - How could AI impact drug discovery and development? - UK Parliament
+4. 86/100 - Ancient Bread Technology Discovered in the Amazon Rainforest - SciTechDaily
 5. 86/100 - Ancient “penis worms” hold genetic secrets from the dawn of animal life - Science Daily
-6. 86/100 - Starstruck: NASA Research Shows How Sun’s Ancient History Shaped Earth - NASA Science (.gov)
-7. 84/100 - NASA reveals stunning first images from its revolutionary Roman Space Telescope - Science Daily
-8. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
+6. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
+7. 82/100 - Life sciences group hails AI discovery platform progress - TheBusinessDesk.com
+8. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
 9. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
-10. 82/100 - Terray Therapeutics raises $157m to expand drug discovery platform - Pharmaceutical Technology
+10. 81/100 - AI Robot beats badminton World Champion by 21-4? Know the science behind the viral video - Moneycontrol.com
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-20T08:33:07.653302+00:00",
+  "created_at": "2026-12-21T09:22:29.417524+00:00",
   "topic": "146,000-year-old discovery reveals the hidden genius of ancient humans",
   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhN21zUmUtZF9XNkJ4RW1SeEdzb282S3FhUWJOel9qeDZSUTVtZ2ZKRjBzZUJHeVZlT3JRUVVHSHY4bV9jUHpCTU9sTlgyYXVsOVVlYWJ2ZG9qSnJiYVkydnhGU01UYVFSbVp0dG5rSQ?oc=5",
   "research_score": 96,
