@@ -12,20 +12,20 @@ https://news.google.com/rss/articles/CBMib0FVX3lxTFBhN21zUmUtZF9XNkJ4RW1SeEdzb28
 TOP 10 CANDIDATES:
 
 1. 96/100 - 146,000-year-old discovery reveals the hidden genius of ancient humans - Science Daily
-2. 90/100 - Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench - Science Daily
-3. 87/100 - How could AI impact drug discovery and development? - UK Parliament
-4. 86/100 - Ancient Bread Technology Discovered in the Amazon Rainforest - SciTechDaily
-5. 86/100 - Ancient “penis worms” hold genetic secrets from the dawn of animal life - Science Daily
-6. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
-7. 82/100 - Life sciences group hails AI discovery platform progress - TheBusinessDesk.com
-8. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-9. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
-10. 81/100 - AI Robot beats badminton World Champion by 21-4? Know the science behind the viral video - Moneycontrol.com
+2. 87/100 - How could AI impact drug discovery and development? - UK Parliament
+3. 86/100 - Saqqara Reveals Its Secrets Once Again... A New Archaeological Discovery Opens Another Chapter in the History of Ancient Egypt - Sada Elbalad English
+4. 84/100 - NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision - Science Daily
+5. 83/100 - AI anxiety or changing career choices? 6,687 Computer Science seats lie vacant - Bangalore Mirror
+6. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
+7. 80/100 - Hanwha Ocean hits back after raid over alleged Samsung Heavy technology theft - TradeWinds News
+8. 80/100 - Bulgarian space technology company raises $205 million to expand satellite manufacturing - Open Access Government
+9. 80/100 - Discovery of rice reveals grains of truth - China Daily Global Edition
+10. 80/100 - Apple: OpenAI's trade secret countersuit discovery demands are out of bounds - AppleInsider
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-21T09:22:29.417524+00:00",
+  "created_at": "2026-12-22T09:20:06.104874+00:00",
   "topic": "146,000-year-old discovery reveals the hidden genius of ancient humans",
   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhN21zUmUtZF9XNkJ4RW1SeEdzb282S3FhUWJOel9qeDZSUTVtZ2ZKRjBzZUJHeVZlT3JRUVVHSHY4bV9jUHpCTU9sTlgyYXVsOVVlYWJ2ZG9qSnJiYVkydnhGU01UYVFSbVp0dG5rSQ?oc=5",
   "research_score": 96,
