@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-Algorae Pharmaceuticals (ASX:1AI): How Are AI Discovery and Drug Supply Progressing?
+From traditional search to AI recommendations: How technology is changing digital discovery
 
-SCORE: 87/100
+SCORE: 88/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0QzeVNQTnhqR20xV3JFdU1CY2VVc2RHLWg2NHpaN0luTDNwUFR2WERscjBEelFZWEdOYW4tTzR1SmctbGpJQkJ0Y3FlOXZyaXM1ZG5uR3YxQmlPcXEya19aSnR1NkJKUkJhQ3VsaDB0MlRfeEN4dUV6Rkh4WmpKOXRDWDlwcHR4Y3ZwSXpRZjIyUS1vNnYycFYxUjNQMElXbVhaSnN1RVV1YU15cGI2dTJfbkZ3Y00ySjByVkczYlQwelZ4U0VlZEcwOA?oc=5
+https://news.google.com/rss/articles/CBMiygFBVV95cUxPekVmWkx0THlaemF2a1llWngxMFhpd19FVy05bVliUHJRTmZ0RnM1SkNyblJlYnZ2V2RWbk15RGREa1NENjhjN0VGWHNoa1gxOUdaa1pzdEJLcEJTZVR2ME1mNEcyQmVITnRtUVl3YXk2S3d4VG05ZnhPSWxBci1JUmVkeHppUFExZUw4YzQzanlWWHZFckFreUJmOTZRRllqY2NxRGd6SlljUFYxY2g3STVtNHlFYkplUEphOWRnaUNuRFlySzYyRTJ30gHPAUFVX3lxTE5pekYwMjJiRWJFV2VybDA2NDQwQlFNSjFUV3NkSjFockRHSkg1VU1GRGgxNFFqSEF0U0JDZ2pSRldRdE9aZUw2M2Q4bFhWaFFnVjlVaWRaODlJU1A1akFSYkpwWXRyY2hPZXFBdV9HWkZJMkVpNURDbjVnakFsY21fczE3REVLd2VRLVdzampRMVlLN3F5NnRPbTdhMDdHVlRSc20wRHc5dEJfSzNnVEpGNGhQaTlDZ1NlbllmU2lOcm1ROTJ3UEdmNmhiZW9WSQ?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 87/100 - Algorae Pharmaceuticals (ASX:1AI): How Are AI Discovery and Drug Supply Progressing? - Kalkine
+1. 88/100 - From traditional search to AI recommendations: How technology is changing digital discovery - CNBC TV18
 2. 87/100 - How could AI impact drug discovery and development? - UK Parliament
-3. 82/100 - Mistral Discovery: Open Science Research Team - Mistral AI
-4. 82/100 - Mistral Discovery Launches as Open AI Science Research Team - Emergent
-5. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-6. 82/100 - Mistral AI Launches Discovery Team to Build Open AI for Science - Unite.AI
-7. 81/100 - Who Carries the Cost of AI-Powered Travel Discovery? - Hospitality Net
-8. 80/100 - Tata Group bets on manufacturing, AI, and technology to build future-ready businesses: Chandrasekaran - Fortune India
-9. 80/100 - SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz - CNBC
-10. 80/100 - Primax Plans Restaurant Robot Launch in Japan with Foxconn Technology - Unite.AI
+3. 87/100 - Algorae Pharmaceuticals (ASX:1AI): How Are AI Discovery and Drug Supply Progressing? - Kalkine
+4. 84/100 - Technology@2026: AI breakthroughs, humanoid robots, space milestones - Business Standard
+5. 82/100 - Mistral Discovery: Open Science Research Team - Mistral AI
+6. 82/100 - Science Talk: Tracking Our Planet's Hidden Water Dynamics from Space - UNU | United Nations University
+7. 82/100 - Mistral forms 12-scientist Discovery team to build open AI for science - Dealroom
+8. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
+9. 82/100 - Mistral Discovery Launches as Open AI Science Research Team - Emergent
+10. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-24T09:06:59.066231+00:00",
-  "topic": "Algorae Pharmaceuticals (ASX:1AI): How Are AI Discovery and Drug Supply Progressing?",
-  "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0QzeVNQTnhqR20xV3JFdU1CY2VVc2RHLWg2NHpaN0luTDNwUFR2WERscjBEelFZWEdOYW4tTzR1SmctbGpJQkJ0Y3FlOXZyaXM1ZG5uR3YxQmlPcXEya19aSnR1NkJKUkJhQ3VsaDB0MlRfeEN4dUV6Rkh4WmpKOXRDWDlwcHR4Y3ZwSXpRZjIyUS1vNnYycFYxUjNQMElXbVhaSnN1RVV1YU15cGI2dTJfbkZ3Y00ySjByVkczYlQwelZ4U0VlZEcwOA?oc=5",
-  "research_score": 87,
+  "created_at": "2026-12-25T09:18:27.361540+00:00",
+  "topic": "From traditional search to AI recommendations: How technology is changing digital discovery",
+  "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekVmWkx0THlaemF2a1llWngxMFhpd19FVy05bVliUHJRTmZ0RnM1SkNyblJlYnZ2V2RWbk15RGREa1NENjhjN0VGWHNoa1gxOUdaa1pzdEJLcEJTZVR2ME1mNEcyQmVITnRtUVl3YXk2S3d4VG05ZnhPSWxBci1JUmVkeHppUFExZUw4YzQzanlWWHZFckFreUJmOTZRRllqY2NxRGd6SlljUFYxY2g3STVtNHlFYkplUEphOWRnaUNuRFlySzYyRTJ30gHPAUFVX3lxTE5pekYwMjJiRWJFV2VybDA2NDQwQlFNSjFUV3NkSjFockRHSkg1VU1GRGgxNFFqSEF0U0JDZ2pSRldRdE9aZUw2M2Q4bFhWaFFnVjlVaWRaODlJU1A1akFSYkpwWXRyY2hPZXFBdV9HWkZJMkVpNURDbjVnakFsY21fczE3REVLd2VRLVdzampRMVlLN3F5NnRPbTdhMDdHVlRSc20wRHc5dEJfSzNnVEpGNGhQaTlDZ1NlbllmU2lOcm1ROTJ3UEdmNmhiZW9WSQ?oc=5",
+  "research_score": 88,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
