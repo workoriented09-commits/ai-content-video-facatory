@@ -13,19 +13,19 @@ TOP 10 CANDIDATES:
 
 1. 93/100 - AI-driven discovery will shape the internet's future: Are brands ready for this shift? - afaqs!
 2. 87/100 - How could AI impact drug discovery and development? - UK Parliament
-3. 87/100 - Four Malaysians Detained in China After 230kg Cocaine Discovery. How Did This Happen? - Newswav
-4. 84/100 - Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans - Science Daily
-5. 82/100 - Mistral Discovery: Open Science Research Team - Mistral AI
-6. 82/100 - Moonshot AI brings Kimi into drug discovery with new life sciences toolkit - TechNode
+3. 85/100 - Do New Year’s resolutions really work? Scientists have a surprising answer - Science Daily
+4. 85/100 - AI may have solved math’s greatest mystery. Can humans understand the answer? - Science | AAAS
+5. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
+6. 82/100 - Mistral Discovery: Open Science Research Team - Mistral AI
 7. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-8. 82/100 - NASA's Roman Space Telescope’s coronagraph clears another milestone for exoplanet discovery - Starlust.org
-9. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
-10. 81/100 - Why can history serve as a mirror? - China Daily Global Edition
+8. 82/100 - Moonshot AI brings Kimi into drug discovery with new life sciences toolkit - TechNode
+9. 81/100 - What is the Cavendish Laboratory's 'impossible' LED? The nanoparticle discovery explained, and how new it is - Nacionale
+10. 81/100 - Are AI tech giants hijacking drug discovery? - Nature
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2026-12-30T09:41:07.897820+00:00",
+  "created_at": "2026-12-31T09:42:33.372778+00:00",
   "topic": "AI-driven discovery will shape the internet's future: Are brands ready for this shift?",
   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc09FOXVUZklwd3pBN1MwV3JRLXdKb1dXRnhmcnNsUGQ5aTRuY3JuVTBxd3YxRWl0RDZ5eVhKYzZaU1JTZDk3bjc1dTlCUHdLSVNzSlFnMk5ma2ZKU1htZzc4TTNqRXNNSFpTNFhwU2d5a1R6QllzRVhwcEYxRzl5U3hXV29aa1N6ajBmSTN2azdpQUZ1WkpjckxTMkNaTkgtZFFSeEl1ZVFCc2drN19rclh5MTJWbjR2bHVDNkhtQzBNWWlRVHZB?oc=5",
   "research_score": 93,
