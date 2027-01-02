@@ -2,33 +2,33 @@ AI CONTENT RESEARCH
 ===================
 
 SELECTED TOPIC:
-AI-driven discovery will shape the internet's future: Are brands ready for this shift?
+How could AI impact drug discovery and development?
 
-SCORE: 93/100
+SCORE: 87/100
 
 SOURCE:
-https://news.google.com/rss/articles/CBMixwFBVV95cUxOc09FOXVUZklwd3pBN1MwV3JRLXdKb1dXRnhmcnNsUGQ5aTRuY3JuVTBxd3YxRWl0RDZ5eVhKYzZaU1JTZDk3bjc1dTlCUHdLSVNzSlFnMk5ma2ZKU1htZzc4TTNqRXNNSFpTNFhwU2d5a1R6QllzRVhwcEYxRzl5U3hXV29aa1N6ajBmSTN2azdpQUZ1WkpjckxTMkNaTkgtZFFSeEl1ZVFCc2drN19rclh5MTJWbjR2bHVDNkhtQzBNWWlRVHZB?oc=5
+https://news.google.com/rss/articles/CBMia0FVX3lxTE4wS3F0UkN5YWlKc2NSbWFmQmdtUS0tMlM2T1VscGdyYVZaY19TR0pVc0FfZ0hiUW5xVVFNN0tocWNUX0FLelJlSDRUTEEwRExDem5XWVBxel9DQW92YkM3empsVGU1N0gwV1h3?oc=5
 
 TOP 10 CANDIDATES:
 
-1. 93/100 - AI-driven discovery will shape the internet's future: Are brands ready for this shift? - afaqs!
-2. 87/100 - How could AI impact drug discovery and development? - UK Parliament
+1. 87/100 - How could AI impact drug discovery and development? - UK Parliament
+2. 86/100 - CERN may have just uncovered the hidden structure of empty space - Science Daily
 3. 85/100 - Do New Year’s resolutions really work? Scientists have a surprising answer - Science Daily
 4. 82/100 - The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development - Science | AAAS
 5. 82/100 - Mistral Discovery: Open Science Research Team - Mistral AI
 6. 82/100 - A concrete vision: Saint-Gobain and Microsoft Discovery build for the future - Microsoft Source
-7. 81/100 - Are AI tech giants hijacking drug discovery? - Nature
-8. 80/100 - Artificial Intelligence | Pros, Cons, Debate, Arguments, Computer Science, & Technology - Britannica
-9. 80/100 - Robots, drugs and space: a hypothesis for science in 2027 - The Observer
-10. 80/100 - The Future of Learning: How Cognitive Science, VR, and Modern Pedagogy Are Redesigning Education for Every Level - AIMA Media
+7. 82/100 - Moonshot AI brings Kimi into drug discovery with new life sciences toolkit - TechNode
+8. 81/100 - Are AI tech giants hijacking drug discovery? - Nature
+9. 80/100 - Artificial Intelligence | Pros, Cons, Debate, Arguments, Computer Science, & Technology - Britannica
+10. 80/100 - Robots, drugs and space: a hypothesis for science in 2027 - The Observer
 
 FINAL VIDEO BRIEF:
 
 {
-  "created_at": "2027-01-01T09:59:47.723076+00:00",
-  "topic": "AI-driven discovery will shape the internet's future: Are brands ready for this shift?",
-  "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc09FOXVUZklwd3pBN1MwV3JRLXdKb1dXRnhmcnNsUGQ5aTRuY3JuVTBxd3YxRWl0RDZ5eVhKYzZaU1JTZDk3bjc1dTlCUHdLSVNzSlFnMk5ma2ZKU1htZzc4TTNqRXNNSFpTNFhwU2d5a1R6QllzRVhwcEYxRzl5U3hXV29aa1N6ajBmSTN2azdpQUZ1WkpjckxTMkNaTkgtZFFSeEl1ZVFCc2drN19rclh5MTJWbjR2bHVDNkhtQzBNWWlRVHZB?oc=5",
-  "research_score": 93,
+  "created_at": "2027-01-02T09:27:19.754250+00:00",
+  "topic": "How could AI impact drug discovery and development?",
+  "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wS3F0UkN5YWlKc2NSbWFmQmdtUS0tMlM2T1VscGdyYVZaY19TR0pVc0FfZ0hiUW5xVVFNN0tocWNUX0FLelJlSDRUTEEwRExDem5XWVBxel9DQW92YkM3empsVGU1N0gwV1h3?oc=5",
+  "research_score": 87,
   "video_length": "40 seconds",
   "format": "vertical 9:16",
   "audience": "General worldwide audience",
